@@ -4,7 +4,7 @@ Software Developer focused on backend, desktop and Android applications.
 
 ## Technologies
 
-C# · .NET 8 · WPF · Python · Django · PostgreSQL · Docker · Kotlin · Android · JavaScript
+ Python · FASTAPI · Django · PostgreSQL · Docker · Kotlin · Android · JavaScript
 
 ## Featured projects
 
