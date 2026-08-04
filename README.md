@@ -10,21 +10,6 @@ Python Backend Developer with 11 months of commercial experience building FastAP
 - RAG, BGE-M3, llama.cpp, Qwen, Yandex AI Studio
 - PyMuPDF, PDF and Excel processing
 
-## Commercial experience
-
-**Python Backend Developer — RZD-Techservice** · September 2025 – July 2026
-
-- Built a FastAPI service for AI-assisted printer diagnostics, connecting an Android client, business logic and AI services.
-- Processed 87,000 service cases: cleaned Excel logs, removed personal data, deduplicated records and generated knowledge cards.
-- Implemented hybrid retrieval in Qdrant with BGE-M3, dense/sparse search, metadata filters, reranking and versioned collections with alias rollback.
-- Integrated service PDFs to extract fault codes, part numbers and illustrations, with deterministic compatibility checks.
-- Connected Yandex AI Studio and local LLMs through llama.cpp/Qwen; added evaluation pipelines, Docker Compose, CI/CD and security checks.
-
-### Results
-
-- Reduced average diagnostic time by 30%.
-- Achieved Hit@5 = 1.0 and MRR = 0.937 on a control set of 1,897 knowledge cards.
-
 ## Featured projects
 
 - [Developer Landing API](https://github.com/soebre1147/developer-landing-api) — FastAPI backend with AI analysis, validation, rate limiting, Docker, OpenAPI, tests and GitHub Actions.
