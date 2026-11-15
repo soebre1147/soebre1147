@@ -1,7 +1,5 @@
 # Hi, I’m Boris Krasovsky 👋
 
-Python Backend Developer with 11 months of commercial experience building FastAPI services, AI/LLM integrations and data-processing pipelines.
-
 ## Core stack
 
 - Python, FastAPI, Pydantic, REST APIs
